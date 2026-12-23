@@ -1,9 +1,9 @@
 name: ts-starlight
 
 version: 1.0.0
-description: 
+description: TypeScript project with Astro and Starlight
 type: feature
 license: MIT
 access: public
 roots:
-- lang-ts
+  - lang-ts

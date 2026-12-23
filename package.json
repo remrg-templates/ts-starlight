@@ -4,9 +4,13 @@
 	"description": "",
 	"author": "{{ remrg:var organization }}",
 	"license": "{{ remrg:var license }}",
+	"type": "module",
 	"scripts": {
-		"build": "tsc -p tsconfig.json && tsc-alias -p tsconfig.json",
-		"dev": "tsc -p tsconfig.json --watch",
+		"build": "astro build",
+		"dev": "astro dev",
+		"start": "astro dev",
+		"preview": "astro preview",
+		"astro": "astro",
 		"typecheck": "tsc -p tsconfig.json --noEmit",
 		"lint": "eslint . --fix && prettier --write . --log-level warn",
 		"lint:check": "prettier --check . && eslint .",
@@ -16,15 +20,16 @@
 		"node": ">=22.0.0",
 		"npm": ">=10.8.2"
 	},
-	"dependencies": {},
-	"devDependencies": {
+	"dependencies": {
+		"@astrojs/starlight": "^0.43.4",
 		"@eslint/js": "^10.0.1",
 		"@types/node": "^22.19.17",
 		"@typescript-eslint/eslint-plugin": "^8.57.2",
 		"@typescript-eslint/parser": "^8.57.2",
-		"eslint": "^10.1.0",
+		"astro": "^7.3.6",
 		"prettier": "^3.8.1",
 		"prettier-plugin-brace-style": "^0.10.1",
+		"sharp": "^0.35.3",
 		"tsc-alias": "^1.9.2",
 		"typescript": "^5.9.3"
 	}
